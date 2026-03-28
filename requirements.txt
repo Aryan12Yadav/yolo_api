@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+ultralytics
+python-dotenv
+pymongo
+boto3
+opencv-python
+numpy
